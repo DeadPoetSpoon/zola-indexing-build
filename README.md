@@ -19,8 +19,6 @@ A GitHub Actions workflow runs daily to check for new [upstream Zola releases](h
 | Linux x86_64 (musl) | `x86_64-unknown-linux-musl` |
 | Linux ARM64 | `aarch64-unknown-linux-gnu` |
 | Windows x86_64 | `x86_64-pc-windows-msvc` |
-| macOS x86_64 | `x86_64-apple-darwin` |
-| macOS ARM64 | `aarch64-apple-darwin` |
 
 ## Manual Trigger
 
